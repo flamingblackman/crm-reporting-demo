@@ -1,0 +1,121 @@
+id,company,source,owner,stage,age_days,amount
+1,Company 001,Inbound,M. Diaz,New,67,8000
+2,Company 002,Event,J. Park,Closed Won,39,35000
+3,Company 003,Outbound,M. Diaz,Meeting,15,12000
+4,Company 004,Event,J. Park,Meeting,15,12000
+5,Company 005,Partner,A. Lee,Closed Won,81,8000
+6,Company 006,Inbound,A. Lee,New,71,20000
+7,Company 007,Event,M. Diaz,New,14,20000
+8,Company 008,Inbound,A. Lee,Closed Won,56,20000
+9,Company 009,Event,M. Diaz,Meeting,75,35000
+10,Company 010,Outbound,M. Diaz,Proposal,31,35000
+11,Company 011,Inbound,A. Lee,Proposal,26,8000
+12,Company 012,Outbound,M. Diaz,Proposal,15,35000
+13,Company 013,Event,A. Lee,Proposal,63,35000
+14,Company 014,Inbound,M. Diaz,Proposal,66,20000
+15,Company 015,Partner,J. Park,Closed Won,25,5000
+16,Company 016,Outbound,A. Lee,New,61,20000
+17,Company 017,Event,A. Lee,Closed Lost,85,12000
+18,Company 018,Outbound,J. Park,Meeting,59,20000
+19,Company 019,Partner,M. Diaz,Qualified,61,20000
+20,Company 020,Partner,J. Park,Closed Lost,7,5000
+21,Company 021,Outbound,J. Park,Closed Lost,55,5000
+22,Company 022,Event,A. Lee,Proposal,66,20000
+23,Company 023,Inbound,A. Lee,Proposal,85,12000
+24,Company 024,Inbound,A. Lee,Qualified,23,20000
+25,Company 025,Partner,J. Park,New,27,35000
+26,Company 026,Event,M. Diaz,New,56,8000
+27,Company 027,Inbound,J. Park,Closed Won,85,12000
+28,Company 028,Inbound,M. Diaz,Closed Won,77,12000
+29,Company 029,Partner,A. Lee,Meeting,67,12000
+30,Company 030,Inbound,A. Lee,Meeting,85,8000
+31,Company 031,Inbound,A. Lee,Meeting,69,20000
+32,Company 032,Outbound,J. Park,Closed Won,35,35000
+33,Company 033,Partner,M. Diaz,Closed Lost,89,35000
+34,Company 034,Partner,M. Diaz,Closed Won,74,20000
+35,Company 035,Event,A. Lee,Qualified,21,5000
+36,Company 036,Event,A. Lee,Closed Won,77,5000
+37,Company 037,Partner,M. Diaz,Proposal,50,12000
+38,Company 038,Partner,J. Park,Qualified,58,12000
+39,Company 039,Inbound,M. Diaz,Closed Lost,86,35000
+40,Company 040,Event,J. Park,Closed Won,7,12000
+41,Company 041,Inbound,J. Park,Proposal,48,20000
+42,Company 042,Partner,A. Lee,Meeting,35,12000
+43,Company 043,Inbound,A. Lee,Proposal,6,8000
+44,Company 044,Outbound,J. Park,Closed Lost,72,5000
+45,Company 045,Inbound,A. Lee,Closed Won,57,5000
+46,Company 046,Outbound,M. Diaz,Meeting,33,35000
+47,Company 047,Inbound,J. Park,Qualified,20,8000
+48,Company 048,Partner,A. Lee,Closed Won,58,8000
+49,Company 049,Inbound,M. Diaz,Proposal,41,35000
+50,Company 050,Event,M. Diaz,Qualified,47,5000
+51,Company 051,Outbound,J. Park,Qualified,46,20000
+52,Company 052,Outbound,M. Diaz,Proposal,40,5000
+53,Company 053,Event,A. Lee,Qualified,80,5000
+54,Company 054,Event,A. Lee,Proposal,68,12000
+55,Company 055,Event,J. Park,Proposal,8,35000
+56,Company 056,Event,A. Lee,Closed Won,30,12000
+57,Company 057,Outbound,A. Lee,Proposal,55,8000
+58,Company 058,Outbound,A. Lee,Proposal,25,35000
+59,Company 059,Event,A. Lee,Meeting,53,20000
+60,Company 060,Inbound,M. Diaz,Closed Lost,2,8000
+61,Company 061,Inbound,J. Park,Qualified,64,8000
+62,Company 062,Event,J. Park,Proposal,56,5000
+63,Company 063,Outbound,A. Lee,Qualified,56,5000
+64,Company 064,Partner,M. Diaz,Proposal,78,12000
+65,Company 065,Outbound,J. Park,Qualified,11,35000
+66,Company 066,Partner,A. Lee,New,11,5000
+67,Company 067,Inbound,M. Diaz,Proposal,10,5000
+68,Company 068,Inbound,J. Park,Closed Lost,64,12000
+69,Company 069,Partner,J. Park,Meeting,21,5000
+70,Company 070,Inbound,A. Lee,Meeting,25,5000
+71,Company 071,Partner,J. Park,Meeting,34,20000
+72,Company 072,Inbound,M. Diaz,Closed Lost,75,8000
+73,Company 073,Inbound,M. Diaz,Qualified,36,35000
+74,Company 074,Event,J. Park,New,28,35000
+75,Company 075,Event,A. Lee,New,64,8000
+76,Company 076,Outbound,A. Lee,Qualified,83,20000
+77,Company 077,Outbound,M. Diaz,Closed Won,10,8000
+78,Company 078,Partner,A. Lee,Qualified,84,20000
+79,Company 079,Event,A. Lee,Closed Won,11,35000
+80,Company 080,Event,J. Park,Closed Won,26,12000
+81,Company 081,Outbound,M. Diaz,Closed Lost,77,8000
+82,Company 082,Inbound,A. Lee,Closed Lost,35,12000
+83,Company 083,Event,J. Park,Qualified,90,35000
+84,Company 084,Inbound,M. Diaz,Closed Lost,53,35000
+85,Company 085,Inbound,M. Diaz,Closed Won,85,20000
+86,Company 086,Partner,M. Diaz,Closed Lost,74,12000
+87,Company 087,Event,J. Park,Closed Won,42,5000
+88,Company 088,Event,A. Lee,Closed Won,70,20000
+89,Company 089,Outbound,A. Lee,Closed Lost,52,35000
+90,Company 090,Outbound,A. Lee,New,12,12000
+91,Company 091,Outbound,J. Park,Proposal,49,5000
+92,Company 092,Event,A. Lee,Qualified,72,5000
+93,Company 093,Event,A. Lee,Meeting,64,20000
+94,Company 094,Outbound,J. Park,Qualified,38,12000
+95,Company 095,Partner,M. Diaz,Proposal,51,12000
+96,Company 096,Event,J. Park,Closed Lost,4,8000
+97,Company 097,Outbound,J. Park,Qualified,26,5000
+98,Company 098,Outbound,M. Diaz,Closed Won,6,12000
+99,Company 099,Inbound,J. Park,Closed Won,45,20000
+100,Company 100,Partner,M. Diaz,Proposal,54,20000
+101,Company 101,Event,A. Lee,New,76,12000
+102,Company 102,Partner,A. Lee,Qualified,38,8000
+103,Company 103,Partner,J. Park,Closed Won,50,20000
+104,Company 104,Partner,A. Lee,Meeting,47,35000
+105,Company 105,Inbound,J. Park,Proposal,37,35000
+106,Company 106,Inbound,J. Park,New,43,20000
+107,Company 107,Inbound,M. Diaz,Qualified,81,35000
+108,Company 108,Outbound,J. Park,Qualified,72,35000
+109,Company 109,Event,J. Park,Meeting,88,12000
+110,Company 110,Outbound,M. Diaz,Closed Lost,70,8000
+111,Company 111,Event,M. Diaz,New,23,20000
+112,Company 112,Outbound,J. Park,Meeting,80,12000
+113,Company 113,Inbound,J. Park,Proposal,18,12000
+114,Company 114,Outbound,M. Diaz,Qualified,73,5000
+115,Company 115,Event,M. Diaz,New,37,12000
+116,Company 116,Partner,M. Diaz,Meeting,37,12000
+117,Company 117,Outbound,M. Diaz,New,48,35000
+118,Company 118,Partner,A. Lee,Closed Lost,55,12000
+119,Company 119,Partner,J. Park,Qualified,62,20000
+120,Company 120,Outbound,J. Park,Proposal,39,5000
