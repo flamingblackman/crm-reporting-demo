@@ -1,5 +1,7 @@
 # CRM Reporting Demo
 
+Pipeline numbers lie when nobody checks them. This demo checks them. Synthetic data, real QA habits.
+
 Synthetic data only. 120 fictional companies, fictional owners, invented amounts and ages. No client or employer data.
 
 ## Question
